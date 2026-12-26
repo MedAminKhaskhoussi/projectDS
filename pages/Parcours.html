@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <p class="logo">Mohamed Amin Khaskhoussi</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Parcours.html" class="active">Education</a></li>
+                <li><a href="comp.html">Skills</a></li>
+                <li><a href="Stages.html">Internships</a></li>
+                <li><a href="Event.html">Events</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="Passions.html">Hobbies</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a href="Testimonial.html">Testimonial</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <label for="study"> <h2> Choose a program : </h2> </label>
+            <select id="Study">
+                <option value="" style="text-align: center;"> ----------->Select<--------- </option>
+                <option value="IIT">Software engineering</option>
+                <option value="Isims">Big Data and data analysis</option>
+                <option value="Bac">Baccalaureate</option>
+            </select>
+            <hr>
+            <div id="Bac" class="option" hidden>
+            <h2>Baccalaureate in experimental sciences</h2>
+            <p><strong>Period: </strong> 2022 - 2023</p>
+            <p><strong>Institution: </strong> Mahmoud Magdich High School</p>
+            <img src="../images/bac.jpeg" alt="Mahmoud Magdich High School picture">
+            <p><strong>Certificate: </strong>Experimental Sciences baccalaureate </p>
+            <img src="../images/science.png" alt="certif_bac">
+
+            </div>
+
+            <div id="Isims" class="option" hidden>
+            <h2>Big Data and data analysis</h2>
+            <p><strong>Period: </strong> 2023-2026</p>
+            <p><strong>Institution: </strong>Higher Institute of Computer Science and Multimedia of Sfax</p>
+            <img src="../images/isims.jpg" alt="ISIMS Image">
+            <p><strong>Certificate: </strong>Bachelor's Degree in Computer Science: Big Data and Data Analysis </p>
+            <img src="../images/adbd.png" alt="certif_liscence">
+            </div>
+
+            <div id="IIT" class="option" hidden>
+            <h2>Software engineering - IIT</h2>
+            <p> <strong>Period: </strong> 2026 - present</p>
+            <p><strong>Institution: </strong> North American Private University</p>
+            <img src="../images/iit.jpeg" alt="NAPU picture">
+            <p><strong>Certificate: </strong>Soon...</p>
+            </div>
+        </section>
+    </main>
+    <script src="../js/education.js"></script>
+    </body>
+</html>
